@@ -1,4 +1,4 @@
-# Entre Páginas — Diário de Leitura
+# Diário de Leitura
 
 ## Sobre o projeto
 Aplicação para registrar livros lidos ou em leitura, acompanhar
